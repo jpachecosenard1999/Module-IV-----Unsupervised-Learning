@@ -36,3 +36,7 @@ def plot_dendrogram(X, method="ward"):
     plt.xlabel("Índices / clusters combinados")
     plt.ylabel("Distancia")
     plt.tight_layout()
+    
+def reconstruction_error_mse(X, X_reconstructed) -> float:
+    """Error de reconstrucción (MSE) promedio por elemento."""
+    return float(np.mean((X - X_reconstructed) ** 2))
